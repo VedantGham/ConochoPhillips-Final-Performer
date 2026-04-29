@@ -1,0 +1,6 @@
+{
+  "Name": "ConocoPhillips_Performer",
+  "ProjectType": "Process",
+  "Description": "The process extracts data from various invoices.",
+  "MainFile": "Main-ActionCenter.xaml"
+}
