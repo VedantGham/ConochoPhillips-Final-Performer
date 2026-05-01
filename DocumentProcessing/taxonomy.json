@@ -3,18 +3,18 @@
   "DocumentTypes": [
     {
       "Connections": [],
-      "DocumentTypeId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements",
-      "Group": "Semi-StructuredDocuments",
+      "DocumentTypeId": "Semi-StructuredDocuments.SettlementStatements.Statement",
+      "Group": "Semi-Structured Documents",
       "Category": "Settlement Statements",
-      "Name": "Plant Settlements Statements",
+      "Name": "Statement",
       "OptionalUniqueIdentifier": "",
       "TypeField": {
-        "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.DocumentType",
+        "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.DocumentType",
         "FieldName": "Document Type"
       },
       "Fields": [
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.MeterName",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.MeterName",
           "FieldName": "Meter Name",
           "IsMultiValue": false,
           "Type": "Text",
@@ -32,11 +32,11 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.MeterNumber",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.MeterNumber",
           "FieldName": "Meter Number",
           "IsMultiValue": false,
           "Type": "Text",
@@ -54,11 +54,11 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.ProductionDate",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.ProductionDate",
           "FieldName": "Production Date",
           "IsMultiValue": false,
           "Type": "Text",
@@ -76,14 +76,14 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.MCF",
-          "FieldName": "MCF",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.Basis",
+          "FieldName": "Basis",
           "IsMultiValue": false,
-          "Type": "Number",
+          "Type": "Text",
           "DeriveFieldsFormat": "",
           "Components": [],
           "SetValues": [],
@@ -94,37 +94,15 @@
             },
             {
               "Key": "Hotkey",
-              "Value": "c"
+              "Value": "a"
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.MMBTU",
-          "FieldName": "MMBTU",
-          "IsMultiValue": false,
-          "Type": "Number",
-          "DeriveFieldsFormat": "",
-          "Components": [],
-          "SetValues": [],
-          "Metadata": [
-            {
-              "Key": "Color",
-              "Value": "#d2d550"
-            },
-            {
-              "Key": "Hotkey",
-              "Value": "q"
-            }
-          ],
-          "RuleSet": null,
-          "DefaultValue": "N/A",
-          "DataSource": null
-        },
-        {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.PressureBase",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.PressureRate",
           "FieldName": "Pressure Base",
           "IsMultiValue": false,
           "Type": "Number",
@@ -134,29 +112,51 @@
           "Metadata": [
             {
               "Key": "Color",
-              "Value": "#bc88dd"
+              "Value": "#5465fd"
             },
             {
               "Key": "Hotkey",
-              "Value": "a"
+              "Value": "q"
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.Basis",
-          "FieldName": "Basis",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.MCF",
+          "FieldName": "MCF",
           "IsMultiValue": false,
-          "Type": "Text",
+          "Type": "Number",
           "DeriveFieldsFormat": "",
           "Components": [],
           "SetValues": [],
           "Metadata": [
             {
               "Key": "Color",
-              "Value": "#da69b3"
+              "Value": "#3222cf"
+            },
+            {
+              "Key": "Hotkey",
+              "Value": "c"
+            }
+          ],
+          "RuleSet": null,
+          "DefaultValue": "NA",
+          "DataSource": null
+        },
+        {
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.MMBTU",
+          "FieldName": "MMBTU",
+          "IsMultiValue": false,
+          "Type": "Number",
+          "DeriveFieldsFormat": "",
+          "Components": [],
+          "SetValues": [],
+          "Metadata": [
+            {
+              "Key": "Color",
+              "Value": "#3ddb77"
             },
             {
               "Key": "Hotkey",
@@ -164,33 +164,11 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.AllocationDecimal",
-          "FieldName": "Allocation Decimal",
-          "IsMultiValue": false,
-          "Type": "Text",
-          "DeriveFieldsFormat": "",
-          "Components": [],
-          "SetValues": [],
-          "Metadata": [
-            {
-              "Key": "Color",
-              "Value": "#7f7c78"
-            },
-            {
-              "Key": "Hotkey",
-              "Value": "l"
-            }
-          ],
-          "RuleSet": null,
-          "DefaultValue": "N/A",
-          "DataSource": null
-        },
-        {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.BTU",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.BTU",
           "FieldName": "BTU",
           "IsMultiValue": false,
           "Type": "Number",
@@ -200,7 +178,7 @@
           "Metadata": [
             {
               "Key": "Color",
-              "Value": "#912eee"
+              "Value": "#8c22d4"
             },
             {
               "Key": "Hotkey",
@@ -208,21 +186,43 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.GasLiftMCF",
-          "FieldName": "Gas Lift MCF",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.AllocationDecimal",
+          "FieldName": "Allocation Decimal",
           "IsMultiValue": false,
-          "Type": "Text",
+          "Type": "Number",
           "DeriveFieldsFormat": "",
           "Components": [],
           "SetValues": [],
           "Metadata": [
             {
               "Key": "Color",
-              "Value": "#4ebd92"
+              "Value": "#e28477"
+            },
+            {
+              "Key": "Hotkey",
+              "Value": "l"
+            }
+          ],
+          "RuleSet": null,
+          "DefaultValue": "NA",
+          "DataSource": null
+        },
+        {
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.GasLiftMCF",
+          "FieldName": "Gas Lift MCF",
+          "IsMultiValue": false,
+          "Type": "Number",
+          "DeriveFieldsFormat": "",
+          "Components": [],
+          "SetValues": [],
+          "Metadata": [
+            {
+              "Key": "Color",
+              "Value": "#e94850"
             },
             {
               "Key": "Hotkey",
@@ -230,21 +230,21 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.GasLiftMMBTU1",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.GasLiftMMBTU1",
           "FieldName": "Gas Lift MMBTU1",
           "IsMultiValue": false,
-          "Type": "Text",
+          "Type": "Number",
           "DeriveFieldsFormat": "",
           "Components": [],
           "SetValues": [],
           "Metadata": [
             {
               "Key": "Color",
-              "Value": "#957352"
+              "Value": "#db2eff"
             },
             {
               "Key": "Hotkey",
@@ -252,21 +252,21 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.DivertedGasMCF",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.DivertedGasMCF",
           "FieldName": "Diverted Gas MCF",
           "IsMultiValue": false,
-          "Type": "Text",
+          "Type": "Number",
           "DeriveFieldsFormat": "",
           "Components": [],
           "SetValues": [],
           "Metadata": [
             {
               "Key": "Color",
-              "Value": "#b6ca15"
+              "Value": "#a444b0"
             },
             {
               "Key": "Hotkey",
@@ -274,21 +274,21 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         },
         {
-          "FieldId": "Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements.DivertedGasMMBTU",
+          "FieldId": "Semi-StructuredDocuments.SettlementStatements.Statement.DivertedGasMMBTU",
           "FieldName": "Diverted Gas MMBTU",
           "IsMultiValue": false,
-          "Type": "Text",
+          "Type": "Number",
           "DeriveFieldsFormat": "",
           "Components": [],
           "SetValues": [],
           "Metadata": [
             {
               "Key": "Color",
-              "Value": "#8522ff"
+              "Value": "#9b8cd4"
             },
             {
               "Key": "Hotkey",
@@ -296,7 +296,7 @@
             }
           ],
           "RuleSet": null,
-          "DefaultValue": "N/A",
+          "DefaultValue": "NA",
           "DataSource": null
         }
       ]
@@ -304,7 +304,7 @@
   ],
   "Groups": [
     {
-      "Name": "Semi-StructuredDocuments",
+      "Name": "Semi-Structured Documents",
       "Categories": [
         "Settlement Statements"
       ]

@@ -89,13 +89,11 @@
       <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
-      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
       <AssemblyReference>UiPath.Workflow</AssemblyReference>
       <AssemblyReference>WindowsBase</AssemblyReference>
     </scg:List>
   </TextExpression.ReferencesForImplementation>
-  <Flowchart sap2010:Annotation.AnnotationText="Flowchart for the Business Rule Validation after the Extraction process has been completed.&#xA;Please note that the Switch statement requires the correct DocumentTypeIDs for it to work properly." DisplayName="Bussiness Rule Validation" sap:VirtualizedContainerService.HintSize="762.6666666666666,444.32333333333327" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+  <Flowchart sap2010:Annotation.AnnotationText="Flowchart for the Business Rule Validation after the Extraction process has been completed.&#xA;Please note that the Switch statement requires the correct DocumentTypeIDs for it to work properly." DisplayName="Bussiness Rule Validation" sap:VirtualizedContainerService.HintSize="582,449.65666666666664" sap2010:WorkflowViewState.IdRef="Flowchart_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -166,7 +164,7 @@
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <av:Point x:Key="ShapeLocation">477.5,416.5</av:Point>
               <av:Size x:Key="ShapeSize">60,60</av:Size>
-              <av:PointCollection x:Key="Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatementsConnector">477.5,446.5 265.2,446.5 265.2,544</av:PointCollection>
+              <av:PointCollection x:Key="Semi-StructuredDocuments.SettlementStatements.StatementConnector">477.5,446.5 265.2,446.5 265.2,544</av:PointCollection>
               <av:PointCollection x:Key="Default">537.5,446.5 708.2,446.5 708.2,542.3333333333333</av:PointCollection>
               <av:PointCollection x:Key="Case1Connector">467.5,406.5 467.5,436.5 460.2,436.5 460.2,455</av:PointCollection>
               <av:PointCollection x:Key="Semi-StructuredDocuments.Financial.ReceiptConnector">507.5,476.5 507.5,506.5 504.7,506.5 504.7,543.6111111111111</av:PointCollection>
@@ -196,7 +194,7 @@
               </sap:WorkflowViewStateService.ViewState>
             </ui:InvokeWorkflowFile>
           </FlowStep>
-          <FlowStep x:Key="Semi-StructuredDocuments.SettlementStatements.PlantSettlementsStatements" x:Name="__ReferenceID1">
+          <FlowStep x:Key="Semi-StructuredDocuments.SettlementStatements.Statement" x:Name="__ReferenceID1">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <av:Point x:Key="ShapeLocation">209.99999999999997,544</av:Point>

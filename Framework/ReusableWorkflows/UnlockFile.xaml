@@ -71,8 +71,6 @@
       <AssemblyReference>UiPath.Platform</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities</AssemblyReference>
       <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
-      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
-      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
       <AssemblyReference>UiPath.Workflow</AssemblyReference>
       <AssemblyReference>WindowsBase</AssemblyReference>
     </sco:Collection>
@@ -85,8 +83,8 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <ui:Comment DisplayName="Comment - UnlockFile" sap:VirtualizedContainerService.HintSize="460.6666666666667,166.66666666666666" sap2010:WorkflowViewState.IdRef="Comment_2" Text="Note: when multiple robots are running DU jobs, synchronization mechanism it is mandatory to ensure that only a single robot can update the learning file at a time. This XAML enables file unlocking of a specific file." />
-    <ui:LogMessage DisplayName="Log Message - UnlockFile" sap:VirtualizedContainerService.HintSize="460.6666666666667,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="{x:Null}" Message="[in_Config(&quot;LogMessage_UnLockFileStarted&quot;)  + in_KeywordLockName + Environment.NewLine + in_Config(&quot;logKey&quot;)]" />
-    <ui:InterruptibleWhile sap2010:Annotation.AnnotationText="While the lock file name exists, rename it to the unlocked version. Then wait 1 second.&#xA;&#xA;If any errors occur, it will be repeated until no errors come up." Condition="[IO.File.Exists(in_KeywordLockName)]" CurrentIndex="{x:Null}" DisplayName="While Unlock" sap:VirtualizedContainerService.HintSize="460.6666666666667,556" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1" MaxIterations="{x:Null}">
+    <ui:LogMessage DisplayName="Log Message - UnlockFile" sap:VirtualizedContainerService.HintSize="460.6666666666667,176.66666666666666" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[in_Config(&quot;LogMessage_UnLockFileStarted&quot;)  + in_KeywordLockName + Environment.NewLine + in_Config(&quot;logKey&quot;)]" />
+    <ui:InterruptibleWhile CurrentIndex="{x:Null}" sap2010:Annotation.AnnotationText="While the lock file name exists, rename it to the unlocked version. Then wait 1 second.&#xA;&#xA;If any errors occur, it will be repeated until no errors come up." Condition="[IO.File.Exists(in_KeywordLockName)]" DisplayName="While Unlock" sap:VirtualizedContainerService.HintSize="460.6666666666667,556" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_1">
       <ui:InterruptibleWhile.Body>
         <Sequence DisplayName="Body of While" sap:VirtualizedContainerService.HintSize="425.6,346.4" sap2010:WorkflowViewState.IdRef="Sequence_2">
           <sap:WorkflowViewStateService.ViewState>
@@ -94,7 +92,7 @@
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <ui:MoveFile sap2010:Annotation.AnnotationText="Overwrite, because the classifier file still exists" ContinueOnError="True" Destination="[in_Config(&quot;ClassifierLearningFilePath&quot;)]" DestinationResource="{x:Null}" DisplayName="Move File to Original State" sap:VirtualizedContainerService.HintSize="384,191.2" sap2010:WorkflowViewState.IdRef="MoveFile_1" Overwrite="True" Path="[in_KeywordLockName]" PathResource="{x:Null}">
+          <ui:MoveFile DestinationResource="{x:Null}" PathResource="{x:Null}" sap2010:Annotation.AnnotationText="Overwrite, because the classifier file still exists" ContinueOnError="True" Destination="[in_Config(&quot;ClassifierLearningFilePath&quot;)]" DisplayName="Move File to Original State" sap:VirtualizedContainerService.HintSize="384,191.2" sap2010:WorkflowViewState.IdRef="MoveFile_1" Overwrite="True" Path="[in_KeywordLockName]">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
@@ -157,6 +155,6 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:InterruptibleWhile>
-    <ui:LogMessage DisplayName="Log Message - UnlockFile complete" sap:VirtualizedContainerService.HintSize="460.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="{x:Null}" Message="[in_Config(&quot;LogMessage_UnLockFileFinished&quot;)  + Environment.NewLine + in_Config(&quot;logKey&quot;)]" />
+    <ui:LogMessage DisplayName="Log Message - UnlockFile complete" sap:VirtualizedContainerService.HintSize="460.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_2" Message="[in_Config(&quot;LogMessage_UnLockFileFinished&quot;)  + Environment.NewLine + in_Config(&quot;logKey&quot;)]" />
   </Sequence>
 </Activity>
